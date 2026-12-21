@@ -1,4 +1,5 @@
 # GenAI Evals Starter (Python)
+[![CI](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml) [![CodeQL](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yaml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yaml)
 
 [![CI](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml)
 ![coverage](docs/coverage.svg)
@@ -217,4 +218,15 @@ Citations‑or‑silence guard skill:
 python -m selabs.skills.citations_or_silence data/evals/citation_required.jsonl \
   --output results/guarded.jsonl
 ```
+```
+
+## What’s New
+
+- 2026-12-21 — Added badges and a minimal reference eval snippet.
+
+## Reference Eval
+
+```bash
+python -m evals.run --dataset data/goldens/sample.jsonl --out results/demo
+cat results/demo/metrics.json
 ```
