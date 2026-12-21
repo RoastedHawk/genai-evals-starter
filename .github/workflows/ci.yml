@@ -27,12 +27,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Generate sample eval results (echo model)
+      - name: Generate sample eval results (regex on digits, echo model)
         env:
           PYTHONPATH: ${{ github.workspace }}/src
         run: |
-          python -m selabs.skills.prompt_eval_runner data/evals/instruction_following.jsonl \
-            --metric exact --model echo --output results/evals.jsonl
+          python -m selabs.skills.prompt_eval_runner data/evals/regex_digits.jsonl \
+            --metric regex --model echo --output results/evals.jsonl
       - name: Generate results chart
         env:
           PYTHONPATH: ${{ github.workspace }}/src
