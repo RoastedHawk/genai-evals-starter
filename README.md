@@ -3,6 +3,11 @@
 
 ![coverage](docs/coverage.svg)
 
+## At a Glance
+- Purpose: compact, deterministic starter to showcase GenAI eval workflow hygiene.
+- What you get: metrics, charts, tests, CI, and portfolio‑ready badges.
+- Status: CI green; coverage and results chart auto‑updated.
+
 Starter kit for building and demonstrating GenAI evaluation workflows in Python.
 
 ## 2‑Minute Quickstart
@@ -131,6 +136,15 @@ CI enforces a minimum 80% coverage using `pytest-cov`. Locally, run:
 ```bash
 pytest --cov=src --cov-report=term-missing
 ```
+
+## How CI & Badges Work
+- CI runs tests (pytest) and uploads `coverage.xml`.
+- A dedicated job generates and commits `docs/coverage.svg`, so the README shows real coverage.
+- A tiny demo eval produces `results/evals.jsonl` and `docs/results.svg` so charts never 404.
+
+## Security & Scanning
+- CodeQL (SAST) workflow included; enable “Code scanning alerts” in repo settings to publish findings.
+- Dependabot monitors Actions/pip.
 
 ## Results Chart
 CI also generates a simple SVG trend chart at `docs/results.svg` from `results/evals.jsonl`. To update locally:
