@@ -1,3 +1,8 @@
+[![CI](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml)
+[![Coverage](https://raw.githubusercontent.com/RoastedHawk/genai-evals-starter/main/docs/coverage.svg)](./docs/coverage.svg)
+[![CodeQL](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
 # GenAI Evals Starter (Python)
 [![CI](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml) [![CodeQL](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yaml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yaml)
 
