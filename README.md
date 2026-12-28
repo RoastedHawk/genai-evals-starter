@@ -1,5 +1,5 @@
 # GenAI Evals Starter (Python)
-[![CI](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml) [![CodeQL](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yaml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yaml)
+[![CI](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/ci.yml) [![CodeQL](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yml/badge.svg)](https://github.com/RoastedHawk/genai-evals-starter/actions/workflows/codeql.yml)
 
 ![coverage](docs/coverage.svg)
 

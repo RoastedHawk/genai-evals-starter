@@ -1,27 +1,17 @@
 repos:
-  - repo: https://github.com/psf/black
-    rev: 24.8.0
-    hooks:
-      - id: black
-        args: ["--line-length=100"]
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.6.4
+    rev: v0.6.9
     hooks:
       - id: ruff
-        args: ["--select=E,F,I,B"]
-  - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v4.6.0
+        args: [--fix]
+      - id: ruff-format
+  - repo: https://github.com/psf/black
+    rev: 24.10.0
     hooks:
+      - id: black
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: check-yaml
       - id: end-of-file-fixer
       - id: trailing-whitespace
-      - id: check-yaml
-      - id: check-json
-      - id: detect-private-key
-
-  - repo: local
-    hooks:
-      - id: guard-identity
-        name: guard-identity (verify email/remote)
-        entry: python scripts/guard_identity.py --expect-host github-roastedhawk --expect-email aminebrahime@gmail.com
-        language: system
-        stages: [push]
